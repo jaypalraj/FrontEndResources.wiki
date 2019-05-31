@@ -11,6 +11,9 @@
 * [CSS to create shapes](https://bennettfeely.com/clippy/)
 * [CSS Easing Functions Cheat Sheet](https://easings.net/en)
 
+## Twitter Bootstrap Resources
+* [Bootstrap 4 Cheat Sheet](https://hackerthemes.com/bootstrap-cheatsheet/)
+
 ## JavaScript Resources
 * [You Might Not Need jQuery](http://youmightnotneedjquery.com/)
 * [JavaScript Keycodes](http://keycodes.atjayjo.com/#charcode)
